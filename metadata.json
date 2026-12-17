@@ -1,0 +1,6 @@
+{
+  "name": "PG77 Cloud",
+  "description": "Lobi cloud gaming lanskap bertema musim dingin dengan katalog game, lembar detail statistik & ulasan pengguna, serta navigasi antar game yang mulus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

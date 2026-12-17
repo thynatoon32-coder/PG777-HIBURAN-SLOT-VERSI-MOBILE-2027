@@ -1,0 +1,50 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val WinterSkyDeep = Color(0xFF061B47)
+val WinterSkyMid = Color(0xFF0D449B)
+val WinterSkyBright = Color(0xFF1A6FD1)
+val WinterPanelDark = Color(0xFF091B36)
+val WinterPanelNavy = Color(0xFF0F2B54)
+
+val GoldHighlight = Color(0xFFFEF08A)
+val GoldBright = Color(0xFFFDE047)
+val GoldPrimary = Color(0xFFFACC15)
+val GoldDeep = Color(0xFFEAB308)
+val GoldAmber = Color(0xFFD97706)
+val GoldBorder = Color(0xFFFEF9C3)
+
+val RoyalBlueTop = Color(0xFF2563EB)
+val RoyalBlueBottom = Color(0xFF1D4ED8)
+val DockBlueTop = Color(0xFF1E56C5)
+val DockBlueBottom = Color(0xFF12327A)
+val IceBlueBorder = Color(0xFF93C5FD)
+val CyanGlow = Color(0xFF38BDF8)
+val CyanLight = Color(0xFF7DD3FC)
+
+val BadgeRedTop = Color(0xFFEF4444)
+val BadgeRedBottom = Color(0xFFB91C1C)
+val EmeraldTop = Color(0xFF4ADE80)
+val EmeraldBottom = Color(0xFF16A34A)
+val EmeraldLight = Color(0xFFDCFCE7)
+
+val IconGreenTop = Color(0xFF34D399)
+val IconGreenBottom = Color(0xFF059669)
+val IconPinkTop = Color(0xFFF472B6)
+val IconPinkBottom = Color(0xFFDB2777)
+val IconAmberTop = Color(0xFFFBBF24)
+val IconAmberBottom = Color(0xFFD97706)
+val IconPurpleTop = Color(0xFFC084FC)
+val IconPurpleBottom = Color(0xFF7E22CE)
+val IconGoldTop = Color(0xFFFACC15)
+val IconGoldBottom = Color(0xFFCA8A04)
+val IconRedTop = Color(0xFFEF4444)
+val IconRedBottom = Color(0xFFB91C1C)
+
+val SantaRed = Color(0xFFDC2626)
+val SantaRedDark = Color(0xFF991B1B)
+val HollyGreen = Color(0xFF15803D)
+val SnowWhite = Color(0xFFF8FAFC)
+val TextDarkIndigo = Color(0xFF1E1B4B)
+val TextMutedIce = Color(0xFFBAE6FD)
