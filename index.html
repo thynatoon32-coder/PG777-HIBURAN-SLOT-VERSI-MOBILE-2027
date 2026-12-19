@@ -1063,6 +1063,27 @@
     initBoard();
     updateUI();
     resizeStage();
+  <!-- ... konten / UI / game Anda di atas ... -->
+
+  <script>
+    // 1. Pemicu fullscreen & kunci orientasi landscape saat sentuhan pertama
+    document.addEventListener('pointerdown', async () => {
+      try {
+        if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+          await document.documentElement.requestFullscreen();
+        }
+        if (screen.orientation && screen.orientation.lock) {
+          await screen.orientation.lock('landscape');
+        }
+      } catch (_) {}
+    }, { once: true });
+
+    // 2. Registrasi Service Worker (syarat PWA agar bisa diinstal tanpa address bar)
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
   </script>
 </body>
 </html>
